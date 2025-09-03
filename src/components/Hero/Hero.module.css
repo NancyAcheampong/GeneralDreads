@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+
+
+.heroTextContainer {
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+}
+.heroText {
+  max-width: 373px;
+  max-height: 188px;
+  font-weight: 400;
+  font-size: clamp(24px, 8vw, 75px);
+  line-height: 100%;
+  font-family: "Great Vibes", sans-serif;
+}

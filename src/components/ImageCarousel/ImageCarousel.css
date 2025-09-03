@@ -1,0 +1,43 @@
+
+
+.first-box {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.second-features {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  width: 100%;
+  padding-left: 40px;
+  overflow-x: auto;
+    scroll-behavior: smooth;
+    justify-content: center
+}
+
+.more-box {
+  display: flex;
+  margin-top: 60px;
+}
+.more-button {
+  width: 291px;
+  height: 45px;
+
+  padding: 20px 50px;
+  background-color: #0a2b35;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Inter", sans-serif;
+  color: #ffffff;
+  border-style: none;
+  
+}
+.more-button-text {
+  width: 230px;
+  margin-left: -20px;
+}
